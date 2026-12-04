@@ -1,5 +1,14 @@
-# Coleta_Servers
 # Verificador de Versão do Servidor Web (Apache)
+![Python](https://img.shields.io/badge/Python-3.6%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-HTTP_Server-D22128?style=for-the-badge&logo=apache&logoColor=white)
+![Requests](https://img.shields.io/badge/Library-Requests-3776AB?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Security-000000?style=for-the-badge&logo=hackthebox&logoColor=white)
+![HTTP](https://img.shields.io/badge/Protocol-HTTP%2FHTTPS-005571?style=for-the-badge)
+![OSINT](https://img.shields.io/badge/OSINT-Reconnaissance-FF6600?style=for-the-badge)
+![CSV](https://img.shields.io/badge/Export-CSV-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Automation](https://img.shields.io/badge/Automation-Network-6A0DAD?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Multiplatform-0078D6?style=for-the-badge)
+![Ethical Use](https://img.shields.io/badge/Usage-Authorized_Only-red?style=for-the-badge)
 
 Script em Python desenvolvido para automatizar a coleta do cabeçalho HTTP `Server` em uma lista de domínios e subdomínios, exportando os resultados diretamente para uma planilha CSV.
 
